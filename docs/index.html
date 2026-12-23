@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explainable AI interfaces for non-expert users · HCI 13</title>
+<meta name="description" content="Explore six mortgage applications with a research model. Compare a feature chart, plain language and what-if explanations.">
+<link rel="stylesheet" href="style.css">
+<script src="parameters.js" defer></script><script src="model.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header><nav class="wrap"><a href="#top" class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" fill="#214bba" rx="10"/><path d="M7 24V14M14 27V9M21 21V15M28 25V11" stroke="white" stroke-width="3.5" stroke-linecap="round"/></svg>HCI Research <span>/ 13</span></a>
+<div class="links"><a href="#explore">Explorer</a><a href="#method">Method</a><a href="https://github.com/SheheryarB/explainable-ai-hci">GitHub ↗</a></div></nav></header>
+<main id="top">
+<div class="wrap hero"><div><div class="eyebrow">Explainable AI interfaces for non-expert users</div>
+<h1>How does AI decide<br> on a <em>home loan?</em></h1>
+<p>Explore six real mortgage applications. See how a research model scores each one, then change a single input to test its decision.</p></div>
+<img src="house.svg" width="410" height="232" alt=""></div>
+<section id="explore" class="wrap" aria-label="Mortgage model explorer">
+<div class="choose"><strong>Select a case</strong><div id="cases" role="group" aria-label="Mortgage cases"></div><button class="reset" id="reset">↺ &nbsp;Reset case</button></div>
+<div class="grid">
+<article class="panel profile">
+<div class="head"><h2>Loan profile</h2><span id="caseid"></span></div>
+<dl><div><dt>Annual income</dt><dd id="income"></dd></div><div><dt>Loan amount</dt><dd id="loan"></dd></div><div><dt>Combined loan-to-value</dt><dd id="ltv"></dd></div></dl>
+<div class="control"><label for="debt">Debt-to-income ratio</label><output for="debt" id="pct"></output></div>
+<input id="debt" type="range" min="36" max="49" step="1" value="41">
+<div class="ends"><span>36%</span><span id="original"></span><span>49%</span></div>
+<p class="hint">This is the share of income spent on debt payments. Move the slider to see how the score changes.</p>
+</article>
+<article class="panel result">
+<div class="head"><h2>Model decision</h2><div class="decision" aria-live="polite"><span id="label"></span><strong id="score"></strong></div></div>
+<div id="tabs" role="group" aria-label="Explanation format"><button aria-pressed="true">Bar chart</button><button aria-pressed="false">In words</button><button aria-pressed="false">What if?</button></div>
+<div id="view"></div>
+<div class="note">The model approves scores of zero or higher. Points are not probabilities.</div>
+</article></div>
+<p class="caution"><b>Research demonstration.</b> The decisions come from a study model. A real lender may decide differently. No personal information is needed.</p>
+</section>
+<section id="method"><div class="wrap"><div class="eyebrow">Behind the explorer</div><h2>What the model can tell us</h2>
+<div class="reading"><article><h3>Where the cases came from</h3><p>We filtered the <a href="https://ffiec.cfpb.gov/data-browser/">2024 HMDA public records</a> for Philadelphia County, Pennsylvania. We trained a logistic regression model on 6,299 applications and tested it on 1,558 others.</p><p>The six examples are held-out cases near the decision boundary. We chose them because changing the debt ratio could flip the prediction. They do not represent all applicants.</p></article>
+<article><h3>Why three explanations?</h3><p>The chart and prose show the same four contributions to a score. The what-if view asks what would happen if one input changed. The HCI question is whether people can use that information to explain the decision.</p><p>The model matches historical lender actions imperfectly. Of 561 model denials in the test set, lenders had approved 489. The score cannot establish repayment ability.</p></article></div>
+<details><summary>How we calculate the points</summary><p>The score equals 100 times the fitted logit. Each signed contribution equals 100 times a coefficient times the standardised input, relative to the training mean. This gives exact interventional SHAP values for this linear score. The reference is +21.7 points. We round only for display.</p><p>The model ranks 19 public debt categories as equally spaced. Between 36% and 49%, each percentage point changes the score by about 11.16 points. That sensitivity depends on the coding. The what-if search uses the closest whole percentage that reverses the current label by at least two model points.</p></details>
+<details><summary>How did the model perform?</summary><p>The test set contained 1,447 reported approvals and 111 denials. The model matched 958 approvals and 72 denials. Overall accuracy was 66.1%, balanced accuracy was 65.5%, and ROC AUC was 0.713. Always approving would give 92.9% accuracy but miss every denial. The training process gave each outcome class equal total weight.</p></details>
+</div></section>
+</main><footer class="wrap"><span>Muhammad Sheheryar · University of the Punjab</span><a href="#top">Back to top ↑</a></footer></body></html>
