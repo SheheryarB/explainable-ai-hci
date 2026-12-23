@@ -8,6 +8,17 @@
 
 Which explanation of an AI mortgage decision would you choose? In a survey of 73 peers, **plain language received the most positive clarity ratings**, but **the bar chart received the most votes**. Only 34 respondents correctly identified what the model’s decision could tell them.
 
+## Research materials
+
+| To explore | Start here |
+| --- | --- |
+| Why the interfaces differ | [HCI design rationale](research/HCI_DESIGN_RATIONALE.md) · [25 references](research/REFERENCES.md) |
+| What peers saw | [Seven-question survey](evaluation/questionnaire.md) · [Procedure and scoring](evaluation/survey_methodology.md) |
+| What the responses show | [Results and paired intervals](evaluation/results.md) · [Aggregate counts](evaluation/aggregate_results.json) |
+| How to reproduce the results | [Replication guide](replication/README.md) · [Mortgage data and model](research/DATASET.md) |
+
+The replication package includes a five-column extract of public mortgage data. Survey calculations use grouped counts only. The [verification script](replication/verify.py) checks both analyses offline once NumPy is installed.
+
 ## One loan, three explanations
 
 In case **C01**, the model approved a $345,000 mortgage with a score of **+4.9**. The threshold is zero. The longest bar shows that the applicant’s debt payments relative to income reduced the score by 19.3 points.

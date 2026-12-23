@@ -1,0 +1,115 @@
+{
+  "training_n": 6299,
+  "training_approved": 5866,
+  "weights": [
+    0.21698362263862409,
+    -0.2859016429325809,
+    0.2752607098887726,
+    -0.06566350872561844,
+    -0.6086304683113938
+  ],
+  "test": {
+    "n": 1558,
+    "reported_approved": 1447,
+    "reported_denied": 111,
+    "tn": 72,
+    "fp": 39,
+    "fn": 489,
+    "tp": 958,
+    "accuracy": 0.6611039794608472,
+    "balanced_accuracy": 0.6553540409794729,
+    "majority_accuracy": 0.9287548138639281,
+    "roc_auc": 0.7130938817186225
+  },
+  "verified_allocations": 18,
+  "secondary_summary_contrasts": {
+    "upward_minus_downward": {
+      "mean_difference_out_of_10": 1.374,
+      "approximate_unadjusted_95_percent_interval": [
+        0.454,
+        2.294
+      ]
+    },
+    "upward_minus_control": {
+      "mean_difference_out_of_10": -0.085,
+      "approximate_unadjusted_95_percent_interval": [
+        -1.275,
+        1.105
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case": "C01",
+      "model_points": 4.855157444171024,
+      "contributions": [
+        2.664850158897504,
+        3.886476469346177,
+        -4.0495371950506165,
+        -19.344994252884444
+      ],
+      "counterfactual_debt_percent": 42,
+      "counterfactual_points": -6.308756325771178
+    },
+    {
+      "case": "C02",
+      "model_points": -5.0368758942926775,
+      "contributions": [
+        7.2963534326959945,
+        -7.975709248523108,
+        -6.710888089443523,
+        -19.344994252884444
+      ],
+      "counterfactual_debt_percent": 40,
+      "counterfactual_points": 6.127037875649526
+    },
+    {
+      "case": "C03",
+      "model_points": 15.897254684428642,
+      "contributions": [
+        7.186079545224602,
+        -9.293729883841918,
+        -6.676290527816414,
+        2.982833286999961
+      ],
+      "counterfactual_debt_percent": 41,
+      "counterfactual_points": -6.430572855455772
+    },
+    {
+      "case": "C04",
+      "model_points": -16.041259916649068,
+      "contributions": [
+        9.61210506959524,
+        -22.473936237030014,
+        -5.53279676019226,
+        -19.344994252884444
+      ],
+      "counterfactual_debt_percent": 39,
+      "counterfactual_points": 6.286567623235335
+    },
+    {
+      "case": "C05",
+      "model_points": 26.995815929030492,
+      "contributions": [
+        5.531971233153712,
+        -1.3856060719290606,
+        -1.831744783056527,
+        2.982833286999961
+      ],
+      "counterfactual_debt_percent": 42,
+      "counterfactual_points": -6.495925380796116
+    },
+    {
+      "case": "C06",
+      "model_points": -26.844696605580943,
+      "contributions": [
+        9.832652844538025,
+        -21.155915601711204,
+        -6.710888089443523,
+        -30.508908022826645
+      ],
+      "counterfactual_debt_percent": 39,
+      "counterfactual_points": 6.6470447042456655
+    }
+  ]
+}

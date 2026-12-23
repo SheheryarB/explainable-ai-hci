@@ -78,3 +78,8 @@ HMDA_Allocation_and_Key.txt
 Chat_Thread_Progress_Log.txt
 # Explicitly allow only reviewed public PDFs in docs/publications
 !docs/publications/*.pdf
+
+# Reviewed five-field public mortgage extract only
+!/replication/data/hmda.csv
+/replication/output/
+/evaluation/private/

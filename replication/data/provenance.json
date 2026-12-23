@@ -1,0 +1,21 @@
+{
+  "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2024&counties=42101&actions_taken=1,2,3&loan_purposes=1",
+  "raw_sha256": "d14245b57192df4ed2747e9450209b0adc711eacc08cca7ae8541954e942b9c3",
+  "features_sha256": "d0d44ba876ea20bbea46827391c8cb252e43c056b7c4eed25686d2a1863008de",
+  "counts": {
+    "downloaded": 15098,
+    "outside_cohort": 6984,
+    "missing_or_unusable": 257
+  },
+  "retained": 7857,
+  "local_filters": {
+    "loan_type": "1",
+    "lien_status": "1",
+    "occupancy_type": "1",
+    "construction_method": "1",
+    "total_units": "1",
+    "reverse_mortgage": "2",
+    "open-end_line_of_credit": "2",
+    "business_or_commercial_purpose": "2"
+  }
+}

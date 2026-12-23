@@ -1,0 +1,90 @@
+{
+  "n": 73,
+  "scale_low_to_high": [
+    "Very unclear",
+    "Somewhat unclear",
+    "Neither clear nor unclear",
+    "Somewhat clear",
+    "Very clear"
+  ],
+  "ratings": {
+    "Chart": [
+      8,
+      23,
+      10,
+      21,
+      11
+    ],
+    "Prose": [
+      4,
+      16,
+      12,
+      31,
+      10
+    ],
+    "What-if": [
+      7,
+      17,
+      19,
+      19,
+      11
+    ]
+  },
+  "preference": {
+    "B — In words": 18,
+    "A — Bar chart": 31,
+    "C — What-if example": 15,
+    "No preference": 9,
+    "None of these": 0
+  },
+  "scope": {
+    "Whether the person will repay the loan": 5,
+    "Whether a real bank will approve the loan": 21,
+    "How the study model reached a decision": 34,
+    "I am unsure": 13
+  },
+  "use": {
+    "Daily": 58,
+    "Weekly": 10,
+    "Never": 3,
+    "Prefer not to say": 1,
+    "Less than once a week": 1
+  },
+  "comparisons": {
+    "Prose/Chart": {
+      "higher": 27,
+      "tied": 30,
+      "lower": 16,
+      "first_only_clear": 13,
+      "second_only_clear": 4
+    },
+    "Prose/What-if": {
+      "higher": 32,
+      "tied": 18,
+      "lower": 23,
+      "first_only_clear": 19,
+      "second_only_clear": 8
+    },
+    "Chart/What-if": {
+      "higher": 22,
+      "tied": 21,
+      "lower": 30,
+      "first_only_clear": 14,
+      "second_only_clear": 12
+    }
+  },
+  "preference_by_use": {
+    "Daily": {
+      "B — In words": 14,
+      "A — Bar chart": 27,
+      "No preference": 6,
+      "C — What-if example": 11
+    },
+    "Weekly": {
+      "C — What-if example": 4,
+      "A — Bar chart": 2,
+      "B — In words": 3,
+      "No preference": 1
+    }
+  }
+}
